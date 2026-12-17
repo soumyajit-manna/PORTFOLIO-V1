@@ -192,11 +192,3 @@ url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300'
 .ab5{left:-300px;bottom:-10px;width:380px;height:30px;background:#8f938c;transform:rotate(-56deg)}
 @media(max-width:760px){.ab1,.ab2,.ab3,.ab4,.ab5{opacity:.4}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.bar i b{width:var(--v)}}
-
-/* Keep scrolling lightweight on phones and tablets. */
-@media(max-width:900px),(hover:none) and (pointer:coarse){
-html{scroll-behavior:auto}
-nav{background:rgba(5,5,5,.96);backdrop-filter:none;-webkit-backdrop-filter:none}
-.nst,.nst1,.nst2,.nst3,.hero h1,.ghost,.frame,.frame .sheet,.frame .st,.gs{filter:none}
-.hbg i{transform:translateZ(0)}
-}
