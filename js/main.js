@@ -10,3 +10,14 @@ x.currentTarget.reset();
 });
 var sk=document.getElementById('sk');
 if('IntersectionObserver' in window){new IntersectionObserver(function(a,o){if(a[0].isIntersecting){sk.classList.add('on');o.disconnect()}},{threshold:.3}).observe(sk)}else{sk.classList.add('on')}
+var loader=document.getElementById('loader');
+if(loader){
+var dismissLoader=function(){
+window.setTimeout(function(){
+loader.classList.add('is-done');
+document.documentElement.classList.remove('loading-active');
+window.setTimeout(function(){loader.remove()},600);
+},2000);
+};
+if(document.readyState==='complete'){dismissLoader()}else{window.addEventListener('load',dismissLoader,{once:true})}
+}
